@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "581f5f83-dc48-48ea-bd7d-a7b48f65fa48",
+  "path": "writing-plans",
+  "path_key": "writing-plans",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/obra/superpowers",
+    "subpath": "skills\\writing-plans",
+    "branch": null
+  }
+}

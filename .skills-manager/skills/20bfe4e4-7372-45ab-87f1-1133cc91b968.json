@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20bfe4e4-7372-45ab-87f1-1133cc91b968",
+  "path": "writing-skills",
+  "path_key": "writing-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/obra/superpowers",
+    "subpath": "skills\\writing-skills",
+    "branch": null
+  }
+}

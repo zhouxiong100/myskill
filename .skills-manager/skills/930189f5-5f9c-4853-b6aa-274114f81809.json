@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "930189f5-5f9c-4853-b6aa-274114f81809",
+  "path": "mermaid-visualizer",
+  "path_key": "mermaid-visualizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/axtonliu/axton-obsidian-visual-skills",
+    "subpath": "mermaid-visualizer",
+    "branch": null
+  }
+}

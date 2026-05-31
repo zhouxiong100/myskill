@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "396b42b5-ee8d-4a0f-b2b3-958b0848a9f4",
+  "path": "azure-resource-visualizer",
+  "path_key": "azure-resource-visualizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "microsoft/azure-skills/azure-resource-visualizer",
+    "subpath": "skills\\azure-resource-visualizer",
+    "branch": null
+  }
+}

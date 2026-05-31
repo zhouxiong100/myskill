@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7d13db5-8ea4-4e26-a957-9b8c77f40335",
+  "path": "karpathy-guidelines",
+  "path_key": "karpathy-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "subpath": "skills\\karpathy-guidelines",
+    "branch": null
+  }
+}

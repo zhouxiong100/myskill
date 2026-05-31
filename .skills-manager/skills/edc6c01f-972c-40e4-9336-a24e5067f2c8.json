@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "edc6c01f-972c-40e4-9336-a24e5067f2c8",
+  "path": "azure-resource-lookup",
+  "path_key": "azure-resource-lookup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "microsoft/azure-skills/azure-resource-lookup",
+    "subpath": "skills\\azure-resource-lookup",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e464f804-5749-4341-ab9a-7e77bb9ee1a2",
+  "path": "obsidian-bases",
+  "path_key": "obsidian-bases",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/kepano/obsidian-skills",
+    "subpath": "skills\\obsidian-bases",
+    "branch": null
+  }
+}

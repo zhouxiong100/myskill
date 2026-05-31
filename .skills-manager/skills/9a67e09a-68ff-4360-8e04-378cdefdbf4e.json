@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a67e09a-68ff-4360-8e04-378cdefdbf4e",
+  "path": "obsidian-canvas-creator",
+  "path_key": "obsidian-canvas-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/axtonliu/axton-obsidian-visual-skills",
+    "subpath": "obsidian-canvas-creator",
+    "branch": null
+  }
+}

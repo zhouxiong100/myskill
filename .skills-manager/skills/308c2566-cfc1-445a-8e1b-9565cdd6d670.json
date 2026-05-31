@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "308c2566-cfc1-445a-8e1b-9565cdd6d670",
+  "path": "excalidraw-diagram",
+  "path_key": "excalidraw-diagram",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/axtonliu/axton-obsidian-visual-skills",
+    "subpath": "excalidraw-diagram",
+    "branch": null
+  }
+}

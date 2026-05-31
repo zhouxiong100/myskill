@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65d0637e-3938-45e9-bb31-0d0aef768a78",
+  "path": "executing-plans",
+  "path_key": "executing-plans",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/obra/superpowers",
+    "subpath": "skills\\executing-plans",
+    "branch": null
+  }
+}

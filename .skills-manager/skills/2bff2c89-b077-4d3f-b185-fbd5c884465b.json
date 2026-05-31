@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2bff2c89-b077-4d3f-b185-fbd5c884465b",
+  "path": "defuddle",
+  "path_key": "defuddle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/kepano/obsidian-skills",
+    "subpath": "skills\\defuddle",
+    "branch": null
+  }
+}
